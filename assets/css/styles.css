@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 2rem;
+  background: #fff;
+}
+
+/* Flexbox para fila superior */
+.row-top {
+  display: flex;
+  justify-content: space-between; /* separa cajas izquierda y derecha */
+  gap: 2rem; /* separación entre cajas */
+  margin-bottom: 2rem;
+}
+
+/* Estilos comunes */
+.box {
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+/* Caja 1: naranja */
+.box1 {
+  border: 2px dashed orange;
+  color: green;
+  width: 45%; /* ocupa casi la mitad de la fila */
+}
+
+/* Caja 2: azul */
+.box2 {
+  border: 2px solid blue;
+  color: black;
+  width: 45%;
+  padding: 1rem 1.5rem;
+}
+
+/* Caja 3: negra */
+.box3 {
+  border: 2px solid black;
+  color: black;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Caja 4: rosa */
+.box4 {
+  border-top: 2px solid pink;
+  width: 100%;
+  padding: 1rem;
+}
+
